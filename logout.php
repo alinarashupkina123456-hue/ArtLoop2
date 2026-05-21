@@ -1,0 +1,1 @@
+<a href="logout.php" class="btn">Вийти з системи</a>
